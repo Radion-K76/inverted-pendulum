@@ -75,7 +75,7 @@ def automatic_control(state):
 
     theta = (theta + math.pi) % (2 * math.pi) - math.pi
 
-    K1 = 1.0
+    K1 = 1.0 if mode == 3 else 0.0
     K2 = 2.0
     K3 = 30.0
     K4 = 9.0
